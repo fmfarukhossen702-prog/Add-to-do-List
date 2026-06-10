@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="src/output.css" />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="flex justify-center items-center h-screen">
+    <div class="container p-8 w-125 bg-[#9d497f] rounded-2xl">
+      <h1 class="text-center text-3xl text-white ">Add to task</h1>
+      <input type="text" id="input" placeholder="inter your task" class=" outline-none w-full py-4 bg-white px-3 rounded-2xl mt-5 mb-3">
+      <button onclick="addClick()" class="py-2 px-3 rounded-2xl bg-[#5cbfb2] hover:bg-[#69d8b3] cursor-pointer duration-200 delay-200 ">Add task</button>
+      <button onclick="removeClick()"  class="py-2 px-3 rounded-2xl bg-[#755cbf] hover:bg-[#a269d8] cursor-pointer duration-200 delay-200 ">Remove task</button>
+
+      <ul id="ulList">
+
+      </ul>
+    </div>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>

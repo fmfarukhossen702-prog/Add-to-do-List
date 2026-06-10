@@ -8,7 +8,7 @@ function addClick (){
         // li ekta tag 
         let li = document.createElement("li")
         li.className = "li-style"
-        li.innerHTML = '<div class="checkInput"> <input type="checkbox">' + inputValue + '</div>'  + '<div class="editRemove" > <span class="editStyle" >Edit</span>  <button onclick="removeTask(this)" >Remove</button></div>'  ;
+        li.innerHTML = '<div class="checkInput"> <input type="checkbox">' + inputValue + '</div>'  + '<div class="editRemove" > <span class="editStyle" onclick=editTask(this) >Edit</span>  <button onclick="removeTask(this)" >Remove</button></div>'  ;
         ul.appendChild(li);
         input.value = "";
 
@@ -34,7 +34,16 @@ function removeClick(){
         let li = checkbox.closest("li");
         li.remove();
     })
+}
+function editTask(editBtn){
+    let edit = editBtn.closest("li");
+    // task theke text ber kora 
+    let editTask = edit.querySelector(".checkInput").textContent.trim();
 
+    // input a bosano 
+    let input = document.getElementById("input");
+    input.value = editTask;
+    edit.remove();
 
 
 }
